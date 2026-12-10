@@ -1,28 +1,37 @@
 const prompt = require('prompt-sync')();
 
 let tahapInstalasi = ["Download file", "Extract file", "Install program", "Setup konfigurasi"];
-let berhasil = false;
-let percobaan = 0;
+let berhasil = false
+let percobaan = 0
+let cobaLagi;
 
-// Tulis kode do-while loop di sini untuk simulasi instalasi
+do {
+    percobaan++
+    berhasil = true
+    console.log(`=== PERCOBAAN INSTALASI ${percobaan} ===`)
+
+    for (let i = 0; i < tahapInstalasi.length; i++) {
+
+        if (Math.random() < 0.2) {
+            console.log(`${tahapInstalasi[i]}... GAGAL!`);
+            berhasil = false;
+            break;
+        }
+        console.log(`${tahapInstalasi[i]}... berhasil`)
+    }
+
+    if (!berhasil) {
+        cobaLagi = prompt("Instalasi gagal! Coba lagi? (y/n): ")
+    }
 
 
+} while (!berhasil && cobaLagi == "y");
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+if (berhasil) {
+    console.log("Instalasi berhasil dalam " + percobaan + " percobaan!");
+} else {
+    console.log("Instalasi dibatalkan setelah " + percobaan + " percobaan.");
+}
 
 
 
