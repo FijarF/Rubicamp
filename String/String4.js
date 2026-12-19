@@ -1,28 +1,25 @@
 function searchInText(text, searchTerm) {
 
-    let count = 0;
-    let position = text.indexOf(searchTerm);
+    let hasil;
+    let vessel = text.indexOf(searchTerm)
+    let count = 0
 
-    while (position !== -1) {
-        count++;
+    while (vessel !== -1) {
 
-        position = text.indexOf(searchTerm, position + searchTerm.length);
+        count++
+        vessel = text.indexOf(searchTerm, vessel + searchTerm.length)
+
     }
 
-    let combined = {
-
+    hasil = {
         found: text.includes(searchTerm),
         firstIndex: text.indexOf(searchTerm),
         count: count
-
     }
-    return combined
+    return hasil
 }
 
 console.log(searchInText("Hello world hello", "hello"));
 console.log(searchInText("JavaScript is awesome", "Python"));
 console.log(searchInText("test test test", "test"));
 
-//{ found: true, firstIndex: 12, count: 1 }
-//{ found: false, firstIndex: -1, count: 0 }
-//{ found: true, firstIndex: 0, count: 3 }
