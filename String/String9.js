@@ -22,6 +22,7 @@ function validateEmail(email) {
     }
 
     let hasil = {
+        
             valid: valid,
             email: email,
             checks: {
