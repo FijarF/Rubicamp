@@ -9,6 +9,7 @@ function analyzeCharacters(text) {
             position: i
         }
         hasil.push(vessel)
+        console.log(hasil)
         
     }
     return hasil

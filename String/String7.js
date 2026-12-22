@@ -1,13 +1,20 @@
 function replaceText(text, oldText, newText) {
 
+    const original = text;
+    let count = 0
 
-let hasil = {
+    while (text.indexOf(oldText) !== -1){
+        count++
+        text =  text.replace(oldText, newText)
+    }
 
-    result: text.replaceAll(oldText, newText),
-    original: text
-}
+    hasil = {
+        result: text,
+        replacement: count,
+        original
+    }
 
-return hasil
+    return hasil
 
 }
 
