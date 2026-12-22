@@ -1,4 +1,4 @@
-let jenisKendaraan = "bus";
+let jenisKendaraan = "motor";
 let durasi = 3;
 let tarif
 
