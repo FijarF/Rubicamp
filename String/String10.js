@@ -1,28 +1,31 @@
-function textAnalyzer(text) {
+function textAnalyzer(sentence) {
 
-    let cleanedText = text.trim()
-    let hasil = {
+    const original = sentence
+    const cleaned = original.trim()
+    const words = cleaned.split(" ")
+    
+    let combined = {
 
-        original: text,
-        cleaned: cleanedText,
+        original,
+        cleaned,
         stats: {
-            totalLength: text.length,
-            cleanedLength: text.trim().length,
-            wordCount: text.split(" ").filter((text) => text !== "").length,
-            sentenceCount: cleanedText.split(".").filter(wadah => wadah !== "").length,
-            uppercaseCount: cleanedText.split("").filter(wadah => /[A-Z]/.test(wadah)).length,
-            lowercaseCount: cleanedText.split("").filter(wadah => /[a-z]/.test(wadah)).length,
+            totalLength: original.length,
+            cleanedLength: cleaned.length,
+            wordCount: words.length,
+            sentenceCount: cleaned.split(".").filter(vessel => vessel !== "").length,
+            uppercaseCount: cleaned.split("").filter(vessel => /[A-Z]/.test(vessel)).length,
+            lowercaseCount: cleaned.split("").filter(vessel => /[a-z]/.test(vessel)).length,
         },
-        words: cleanedText.split(" "),
-        longestWord: cleanedText.split(" ").reduce((longest, item) => item.length > longest.length ? item : longest),
-        shortestWord: cleanedText.split(" ").reduce((longest, item) => item.length < longest.length ? item : longest),
-        hasNumber: (/[0-9]/.test(text)) ? true : false,
-        hasSpecialChars: (/[!@#$%^&*]/.test(text)) ? true : false,
+        words,
+        longestWord: words.reduce((longest, vessel) => vessel.length > longest.length ? vessel : longest),
+        shortestWord: words.reduce((longest, vessel) => vessel.length < longest.length ? vessel : longest),
+        hasNumber: /[0-9]/.test(cleaned) ? true : false,
+        hasSpecialChars: /[^A-Za-z0-9\s]/.test(cleaned) ? true : false,
 
     }
 
-    return hasil
-    
+    return combined
+
 }
 
 let result = textAnalyzer("  Hello World! This is a TEST string.  ");
