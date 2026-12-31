@@ -14,9 +14,9 @@
         "married": true
     },
     {
-         "name": "Aziz",
+        "name": "Aziz",
         "height": 167,
-        "weight":   57.5,
+        "weight": 57.5,
         "birthdate": "1996-05-13",
         "married": false
     }

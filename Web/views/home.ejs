@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD (Create, Read, Update, Delete)</title>
+</head>
+
+<body>
+    <h1>JSON CRUD (Create, Read, Update, Delete)</h1>
+</body>
+
+<body>
+    <a href="/add">Insert Detail</a>
+    <table>
+        <tr>
+            <th>No.</th>
+            <th>Name</th>
+            <th>Height</th>
+            <th>Weight</th>
+            <th>Birthdate</th>
+            <th>Is Married</th>
+            <th>Actions</th>
+        </tr>
+        <% for(let i=0; i <listData.length; i++){ %>
+            <tr>
+                <td> <%= i + 1 %> </td>
+                <td> <%= listData[i].name%> </td>
+                <td> <%= listData[i].height%> </td>
+                <td> <%= listData[i].weight%> </td>
+                <td> <%= listData[i].birthdate%> </td>
+                <td> <%= listData[i].married%> </td>
+            </tr>
+            <% } %>
+    </table>
+</body>
+
+</html>
