@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <link rel="stylesheet" href="HomePage.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CRUD (Create, Read, Update, Delete)</title>
@@ -12,16 +13,15 @@
 </body>
 
 <body>
-    <a href="/add">Insert Detail</a>
-    <table>
+    <a href="/add" class="createButton">Tambah</a>
+    <table class="listTable">
         <tr>
             <th>No.</th>
             <th>Name</th>
             <th>Height</th>
             <th>Weight</th>
-            <th>Birthdate</th>
+            <th>Birth Date</th>
             <th>Is Married</th>
-            <th>Actions</th>
         </tr>
         <% for(let i=0; i <listData.length; i++){ %>
             <tr>

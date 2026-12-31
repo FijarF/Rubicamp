@@ -1,0 +1,47 @@
+body {
+    background-color: #EFF8FFFF;
+}
+
+.listTable {
+    font-family: Times, Impact, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+    border: 2px solid #ddd;
+}
+
+td,
+th {
+    border: none;
+    padding: 12px;
+}
+
+th {
+    font-size: larger;
+    font-weight: bolder;
+    background-color: #EFF8FFFF;
+}
+
+td {
+    font-size: large;
+}
+
+tr:nth-child(odd) {
+    background-color: #F2F2F2FF;
+}
+
+tr:hover {
+    background-color: #ddd;
+}
+
+.createButton {
+    display: block;
+    width: 100%;
+    background-color: #390DEAFF;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+}
