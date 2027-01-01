@@ -10,9 +10,13 @@
 
 <body>
     <form action="save" method="post" class="myForm">
-        <input type="text" name="name" placeholder="Insert your name">
-        <input type="number" name="height" step="any" placeholder="Insert your height">
+        <label for="name">Name</label>
+        <input type="text" name="name" placeholder="Insert your Name">
+        <label for="height">Height</label>
+        <input type="number" name="height" step="any" placeholder="Insert your Height">
+        <label for="weight">Weight</label>
         <input type="number" name="weight" step="any" placeholder="Insert your Weight">
+        <label for="date">Birth Date</label>
         <input type="date" name="birthdate">
         <label for="isMarried">Have you married?</label>
         <select name="isMarried">
@@ -23,7 +27,7 @@
 </body>
 
 <body>
-    <button type="submit">Save</button>
+    <button type="submit" class="submitButton">Save</button>
     <a href="/" class="cancelButton">Cancel</a>
 </body>
 
